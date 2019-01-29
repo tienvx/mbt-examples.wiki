@@ -1,3 +1,1 @@
-# MBT Examples Documentation
-
-1. [Debug](./Debug.md)
+Welcome to the mbt-examples wiki!
